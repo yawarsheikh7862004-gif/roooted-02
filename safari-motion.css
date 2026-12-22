@@ -1,0 +1,130 @@
+#start{--night:#182f24!important;--copper:#efb568!important;--paper:#fff8e7!important;background:#fff8e7!important}
+#start #top,#start .page-top,#start #mobile-menu,#start .notices,#start .fieldmenu,#start .packages,#start .outro,#start #hero,#start .float:before{background-color:#182f24!important}
+#start .agency-bar{background:#f7e6be;color:#342310}
+#start.home #frontier{background:radial-gradient(circle at 73% 44%,#ffefbb 0%,transparent 35%),linear-gradient(160deg,#f4c27d,#fff1cd 75%)!important;color:#241e11!important;padding:clamp(35px,3vw,58px) 7vw 24px!important}
+#start.home #frontier .story :is(h2,p,.kicker,.zone-link,.agency-line),#start #frontier .credit,#start #frontier .hero-controls :is(span,button,a),#start #frontier .quick a{color:#262015!important;text-shadow:none!important}
+#start.home #frontier .story h2 em,#start.home #frontier .story .hindi,#start #frontier .quick a:before{color:#874018!important}
+#start.home #frontier .story h2 em{font-style:italic}
+#start #frontier .quick a,#start #frontier .hero-controls button{border:1px solid #6b482a80!important;background:#fff5db85!important}
+#start #frontier .quick a:hover,#start #frontier .hero-controls button:hover{background:#fff9e7!important}
+#start #frontier .meter{background:#aa875d}#start #frontier .meter:after{background:#1f3927}
+#start.home #frontier .story a.btn.gold{background:#183625!important;color:#fff9e7!important}
+#start #frontier .tracks{color:#88401780}
+#start.home #frontier .scenes{pointer-events:auto;cursor:pointer;box-shadow:0 28px 38px -21px #5c38067d;border-color:#88431b;background:#fff1ce}
+#start.home #frontier .scenes:after{border:2px dashed #96552099;animation-duration:45s}
+#start.home #frontier .scenes img:first-child{object-position:89% center!important}
+#start .scenes canvas{position:absolute;inset:2.5%;width:95%;height:95%;border-radius:50%;opacity:0;pointer-events:none;transition:opacity .4s}
+#start .scenes img:first-child.active~canvas{opacity:1}
+#start .drive{height:55px;background:linear-gradient(#fff1cd 0 78%,#8c6536 79% 81%,#faf2da 82%);overflow:hidden}
+.drive svg{width:98px;height:54px;display:block}
+#start #options{padding:54px 6vw 64px;background:#faf2da;color:#1b2d21;scroll-margin-top:95px}
+#options .intro{display:flex;justify-content:space-between;align-items:end;gap:24px;margin:0 auto 24px}
+#options .intro [lang=hi]{color:#8b4618;font-size:22px}
+#start #options h2{font:600 clamp(42px,5.5vw,96px)/1 Field;margin:5px 0 0;letter-spacing:-.04em;color:#1b2d21}
+#start #options .intro p{max-width:34ch;color:#473821;font:16px/1.5 Trail}
+#options .fan{display:flex;gap:14px;height:430px}
+#options .blade{position:relative;flex:1;min-width:0;border-radius:22px;isolation:isolate;overflow:hidden;transition:flex .75s cubic-bezier(.2,.7,.2,1);background:#142416;cursor:pointer;display:flex;flex-direction:column;justify-content:end}
+#options .blade.expanded{flex:2.5}
+#options .blade img,#options .blade:before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+#options .blade:before{content:'';background:linear-gradient(transparent 15%,#0b181195 55%,#081710 98%);z-index:-1}
+#options .blade.expanded:before{background:linear-gradient(transparent 12%,#09180fea 76%)}
+#options .blade button{color:white;padding:20px;text-align:left;background:transparent;border:none;width:100%;cursor:pointer}
+#options .blade button span{position:absolute;top:14px;left:16px;border-radius:100%;border:1px solid #fff8;background:#102619bb;width:40px;line-height:38px;text-align:center;font-size:14px}
+#options .blade button b{position:absolute;top:20px;right:16px;color:white;background:#13251ec9;border-radius:50%;width:32px;font:24px/32px Trail;text-align:center;transition:transform .7s}
+#options .expanded button b{transform:rotate(45deg);visibility:hidden}
+#options .blade button strong{font:600 clamp(26px,2.9vw,55px)/1 Field;text-shadow:0 2px 8px #15140c}
+#options .blade div{padding:0 20px 22px}
+#start #options .blade p{color:white;margin:0 0 12px;line-height:1.5;font:15px/1.4 Trail}
+#start #options .blade a{background:#ffdea1;color:#182619;display:inline-block;border-radius:32px;padding:12px 15px;font:700 13px Trail;text-decoration:none;margin:4px 5px 2px 0}
+#options .blade a:hover{background:white!important}
+#start #options .agency-line{max-width:100%;margin:18px 0 4px}
+#start #options>small{color:#413321;font:13px/1.45 Trail}
+#start .fieldmenu img{margin-bottom:18px;border-radius:50%}
+#start #frontier .story .kicker:before{background:#884017}
+#start #frontier .hero-controls .discover svg,#start #frontier .story .zone-link svg{color:#783510;stroke:currentColor}
+#start #frontier .stories{min-height:460px;display:grid;align-items:center}
+#start .rj-ex-card .agency-line{background:#12281fea;color:white;padding:6px 10px;border-radius:5px}
+#start .outro .agency-line,#start #hero>.agency-line{color:#fff4de}
+#start .rj-field .rj-field-grid figure img{transition:scale .8s}
+#start .rj-field .rj-field-grid figure:hover img{scale:1.08}
+#start #safaris .shadow-card{transition:box-shadow .4s}
+#start #safaris .shadow-card:hover{box-shadow:0 20px 32px #2c281522}
+#start #frontier .story[hidden],#options .blade div[hidden]{display:none!important}
+@media(max-width:980px){
+#options .fan{flex-direction:column;height:630px;gap:10px}
+#options .blade{flex:0 0 86px;transition:flex-basis .65s ease}
+#options .blade.expanded{flex-basis:342px}
+#options .blade button{padding:14px 52px 14px 63px;min-height:80px}
+#options .blade button span{left:12px;top:22px}
+#options .blade button b{top:25px}
+#options .blade button strong{font-size:30px}
+#options .intro{display:block}
+#options .blade div{padding:0 14px 17px}
+#start #options .intro p{margin-top:14px;max-width:none}
+#start #options{padding:35px 4% 44px}
+#start #options .blade a{padding:11px;font-size:12px}
+}
+@media(max-width:800px){
+#start #frontier .stories{min-height:304px}
+#start.home #frontier .story h2 em{margin-left:5px}
+#start #frontier .hero-controls .pager{inset:auto!important;display:flex}
+#start #frontier .hero-controls{display:flex!important}
+#start.home #frontier .story .kicker{display:block!important;text-align:center}
+#start #frontier .quick{gap:4px}
+#start #frontier .quick a{font-size:11px;padding:7px 8px}
+#start #frontier .quick a:before{display:none}
+#start #frontier .agency-line{font-size:11px}
+#start .drive svg{width:83px}
+}
+@media(prefers-reduced-motion:reduce){#options .blade{transition:none}#start .scenes{cursor:default}}
+#start.home #frontier .quick a{transition:background .25s,color .25s!important}
+#start .rj-ex-card h3,#start .rj-ex-card p,#start .rj-ex-card a{color:#fffbea!important;text-shadow:0 1px 4px #071810,0 2px 14px #071810}
+#start .rj-ex-card:after{background:linear-gradient(transparent 5%,rgba(7,22,14,.44) 38%,#0b1b13ee 93%)!important}
+#start .season .weather>div,#start .season .weather>div p{color:#fff!important}
+#start .season .weather>span:first-child{align-self:flex-start;padding:7px 10px;background:#15291ec9;color:white;border-radius:5px}
+#start #frontier .story .actions{gap:16px}
+#start .agency-line{overflow-wrap:anywhere}
+#start #frontier .hero-controls{min-height:40px}
+#start.home #frontier .stories{position:relative}
+#start .scenes:has(img:not(:first-child).active){cursor:default}
+#start .blade button:focus-visible{outline-offset:-5px}
+#start .float[data-label]:before{max-width:106px}
+@media(max-width:700px){
+#start .float.rj-contact[data-label]{padding-top:18px!important}
+#start .float.rj-contact[data-label]:before{top:1px;bottom:auto;left:0;right:0;padding:0;max-width:none;background:transparent;font-size:10px;line-height:16px;color:#fffbe8}
+#start.home #top nav+div{display:flex!important;margin-left:auto}
+#start.home #top nav+div>a:first-child,#start.home #top nav+div i{display:none!important}
+#start.home #top nav+div>a:last-child{padding:9px 10px!important;font-size:11px!important;line-height:1.2}
+#start.home #top>div:first-child{padding:0 6px 0 10px!important}
+#start.home #top .logo-ring{width:36px!important;height:36px!important}
+#start.home #top a.group{gap:6px}
+#start.home #top a.group span:first-child{font-size:16px!important}
+#start.home #top a.group span:last-child{font-size:8px!important}
+#start.home #frontier .story .kicker{display:block!important;margin:0 auto 8px!important}
+#start.home #frontier .story h2,#start.home #frontier .story h2.lead-title{font-size:clamp(38px,11.9vw,70px)!important;line-height:1!important}
+#start.home #frontier .story .actions{justify-content:center!important;gap:13px;margin-top:12px!important}
+#start.home #frontier .story p{margin:8px auto 10px!important}
+#start.home #frontier .scenes{width:min(53vw,245px)}
+#start.home #frontier .stories{min-height:0!important}
+#start.home #frontier .quick a{padding:6px 7px;font-size:10px}
+#start #frontier .quick a:before{content:none}
+#start #frontier .story .zone-link{font-size:11px}
+#start #frontier .story .btn.gold{padding:12px 16px}
+#start #frontier .story .agency-line{margin-bottom:0}
+}
+@media(max-width:365px){
+#start.home #top a.group span:first-child{font-size:14px!important}
+#start.home #top a.group span:last-child{display:none!important}
+#start.home #top nav+div>a:last-child{max-width:66px;text-align:center}
+#start .eyes i{display:none}
+#start.home header#top{padding-right:66px!important}
+}
+@media(max-width:365px){
+#start.home #top nav+div>a:last-child,#start.home #top nav+div>a:last-child span{white-space:normal!important;line-height:1.2!important;text-align:center;justify-content:center;font-size:10px!important}
+#start.home #top nav+div>a:last-child{padding:7px!important}
+}
+#start .outro .agency-line{max-width:36ch}
+#start .float[data-label]:before{max-width:none}
+@media(min-width:701px){#start .float[data-label]:before{font-size:10px}}
+#start #frontier .credit{right:17%}
+@media(max-width:700px){#start #frontier .credit{right:4%}}
