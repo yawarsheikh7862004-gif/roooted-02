@@ -35,3 +35,16 @@ body.home #rates h3,body.home #rates .packages h3{font-family:RJEditorial,Georgi
 .rj-photo-triptych img:hover{transform:scale(1.025)}
 @media(max-width:700px){.rj-photo-triptych{grid-template-columns:1fr 1fr;gap:8px}.rj-photo-triptych img{height:190px}.rj-photo-triptych img:first-child{grid-column:1/-1;height:245px}body.home #rates{padding-left:0;padding-right:0}body.home #rates>div{padding-left:18px;padding-right:18px}body.home #rates h2{font-size:clamp(2.1rem,8vw,3.1rem)}body.home #rates p,body.home #rates td{font-size:clamp(.92rem,3.5vw,1rem);line-height:1.7}body.home #rates .packages a{min-height:56px}body.home #frontier .lead-title{font-size:clamp(3.2rem,13vw,5.2rem)}}
 @media(prefers-reduced-motion:reduce){.rj-motion-ready .rj-reveal:not(.rj-visible){opacity:1;transform:none;filter:none}.rj-intro,.rj-intro *{animation:none!important;transition:none!important}.rj-paw{display:none}body.home #frontier .scene{transition:none;transform:none}}
+
+/* Single logo opening with footprints travelling across the logo itself. */
+.rj-intro-inner{width:min(65vw,260px);height:min(65vw,260px);display:grid;place-items:center}
+.rj-intro-logo{width:clamp(125px,23vw,200px);height:clamp(125px,23vw,200px);position:relative;z-index:1}
+.rj-intro-inner .rj-paw{z-index:3;font-size:34px;position:absolute;left:15%;top:70%;right:auto;animation:rjPawTrack 1.25s ease-in-out both}
+.rj-intro-inner .rj-paw-two{left:42%;top:48%;animation-delay:.28s}
+.rj-intro-inner .rj-paw-three{left:65%;top:26%;animation-delay:.56s}
+@keyframes rjPawTrack{0%{opacity:0;transform:scale(.5) rotate(-30deg)}45%{opacity:.85;transform:scale(1) rotate(-30deg)}100%{opacity:0;transform:scale(1.15) rotate(-30deg)}}
+.rj-intro-line{position:absolute;bottom:0}
+/* Do not hide any page text while waiting for intersection observers. */
+.rj-motion-ready .rj-reveal:not(.rj-visible){opacity:1!important;transform:none!important;filter:none!important}
+/* Preserve full fee and cost explanations on narrow screens. */
+#rates,#travel-guide{overflow:visible!important}#rates article,#rates p,#rates table,#travel-guide article{opacity:1!important;clip-path:none!important}

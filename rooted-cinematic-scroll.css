@@ -1,9 +1,14 @@
-/* Rooted Journeys cinematic scroll: rotating section reveals, no repeated logo overlay. */
-.rj-cine-section{position:relative;transform-origin:50% 65%;transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform 1.2s cubic-bezier(.16,1,.3,1),filter 1.1s ease;backface-visibility:hidden}
-.rj-cine-ready .rj-cine-section:not(.rj-cine-visible){opacity:.3;transform:perspective(1300px) translate3d(calc(var(--rj-cine-side,1)*32px),70px,0) rotateY(calc(var(--rj-cine-side,1)*-9deg)) rotateX(7deg) scale(.91);filter:blur(5px)}
-.rj-cine-ready .rj-cine-section.rj-cine-visible{opacity:1;transform:perspective(1300px) translate3d(0,0,0) rotateY(0) rotateX(0) scale(1);filter:blur(0)}
-/* Protect interactive content and avoid sideways overflow during perspective effects. */
-html,body{overflow-x:clip}
-.rj-cine-section form,.rj-cine-section input,.rj-cine-section select,.rj-cine-section textarea,.rj-cine-section button{pointer-events:auto}
-@media(max-width:700px){.rj-cine-ready .rj-cine-section:not(.rj-cine-visible){opacity:.55;transform:perspective(900px) translate3d(0,35px,0) rotateX(5deg) scale(.96);filter:blur(2px)}}
-@media(prefers-reduced-motion:reduce){.rj-cine-section,.rj-cine-ready .rj-cine-section:not(.rj-cine-visible){opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
+/* Cinematic, accessible scroll choreography: never hides content or blocks controls. */
+.rj-cine-section{position:relative;isolation:isolate;transform-origin:center center;transition:transform 1.05s cubic-bezier(.16,1,.3,1),filter 1s ease;will-change:auto}
+.rj-cine-ready .rj-cine-section.rj-cine-enter{animation:rjSectionEnter 1.15s cubic-bezier(.16,1,.3,1) both}
+@keyframes rjSectionEnter{0%{transform:perspective(1300px) translateY(55px) rotateX(8deg) scale(.95);filter:blur(5px)}65%{filter:blur(0)}100%{transform:none;filter:none}}
+.rj-cine-ready .rj-cine-section.rj-cine-enter:nth-of-type(even){animation-name:rjSectionSide}
+@keyframes rjSectionSide{0%{transform:perspective(1400px) translateX(35px) rotateY(-7deg) scale(.95);filter:blur(4px)}100%{transform:none;filter:none}}
+.rj-cine-ready .rj-cine-item.rj-cine-enter{animation:rjItemEnter .95s cubic-bezier(.16,1,.3,1) both}
+@keyframes rjItemEnter{from{transform:translateY(25px) scale(.96);filter:blur(3px)}to{transform:none;filter:none}}
+/* Pricing must remain fully visible, even with long tables on phones. */
+#rates,#rates *,#travel-guide,#travel-guide *,#services,#services *{visibility:visible}
+#rates table{max-width:none}#rates [style*="overflow-x"],#rates .overflow-x-auto{overflow-x:auto!important;-webkit-overflow-scrolling:touch}
+#rates td,#rates th{white-space:normal;overflow-wrap:anywhere}
+@media(max-width:700px){.rj-cine-ready .rj-cine-section.rj-cine-enter{animation-duration:.8s}#rates{overflow:visible!important}#rates>div{max-width:100%!important}}
+@media(prefers-reduced-motion:reduce){.rj-cine-section,.rj-cine-item{animation:none!important;transform:none!important;filter:none!important}}
