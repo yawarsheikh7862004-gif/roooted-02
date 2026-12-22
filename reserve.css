@@ -1,0 +1,58 @@
+@font-face{font-family:Hindi;src:url(NotoSerifDevanagari-Bold.ttf);font-display:swap}
+#start [lang=hi]{font-family:Hindi,serif;letter-spacing:normal;text-transform:none}
+#start header{margin-bottom:0}
+#start .agency-bar{position:absolute;top:100%;left:0;width:100%;text-align:center;padding:5px 9px;background:#e9dabf;color:#182f34;font:700 11px/1.45 Trail;box-sizing:border-box;z-index:4}
+#start header+main,#start .page-top+div{padding-top:27px}
+#start .agency-line{display:block;max-width:50ch;font:600 12px/1.5 Trail;letter-spacing:0;text-transform:none;margin:9px 0;color:inherit;white-space:normal}
+#start .float[data-label]:before{content:attr(data-label);display:block;background:#102832;color:white;text-align:center;border-radius:20px;font:600 11px/1.3 Trail;padding:5px 9px}
+#start .package-summary{background:#f1e5cf;padding:8px 12px;border-radius:10px;font:700 13px Trail;color:#153238}
+#start .packages{margin:26px auto;padding:clamp(16px,3vw,46px);background:#102832;color:#fff9eb;text-align:left;border-radius:22px}
+#start .packages [lang=hi],#start .dual{display:block;color:#ffbf89;font-size:21px;line-height:1.6}
+#start .dual{color:#915733}
+#start .packages h3{font:600 clamp(32px,4vw,58px)/1.1 Field;color:white;margin:8px 0}
+#start .packages p{font:15px/1.6 Trail;color:#ede6df;margin:12px 0;max-width:80ch}
+#start .packages>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr));gap:12px;margin:22px 0 12px}
+#start .packages a{border:1px solid #ffffff55;border-radius:10px;color:white;display:flex;justify-content:space-between;align-items:center;padding:18px 12px;font:600 14px Trail;text-decoration:none;gap:8px;transition:background .3s}
+#start .packages a:hover{background:#264450}
+#start .packages b{color:#ffcb9c;font:700 13px Trail;white-space:nowrap}
+#start .packages .agency-line{max-width:none;color:#ffcb9c}
+#start.home #frontier{display:grid!important;grid-template-columns:1.1fr 1fr;grid-template-rows:1fr auto;align-items:center;gap:18px 4vw;min-height:0!important;padding:clamp(42px,5vw,88px) 7vw 38px!important;background:radial-gradient(ellipse at 74% 48%,#355050,#102832 58%)!important}
+#start.home #frontier .scenes{position:relative!important;inset:auto;width:94%;height:auto;aspect-ratio:1;grid-column:2;grid-row:1;justify-self:center;border-radius:50%;overflow:visible;z-index:0;border:1px solid #ffd8a780;padding:12px}
+#start.home #frontier .scenes:after{inset:-14px;border-radius:50%;border:1px dashed #ffdbab6b;background:none!important;width:auto;height:auto;animation:turn-ring 100s linear infinite}
+@keyframes turn-ring{to{transform:rotate(360deg)}}
+#start.home #frontier .scenes img.scene{inset:2.5%;width:95%!important;height:95%!important;object-position:50% center!important;border-radius:50%;transform:scale(.98);object-fit:cover}
+#start.home #frontier .scenes img.active{transform:scale(1)}
+#start.home #frontier .stories{padding:0!important;grid-column:1;grid-row:1;align-self:center!important;width:100%;min-width:0}
+#start.home #frontier .story .hindi{display:block;font:700 clamp(24px,2.25vw,38px)/1.5 Hindi;color:#ffc894}
+#start.home #frontier .story .kicker{margin:4px 0 21px;font-size:11px}
+#start.home #frontier .story h2,#start.home #frontier .story h2.lead-title{font:500 clamp(64px,8.7vw,152px)/.88 Field!important;letter-spacing:-.045em}
+#start.home #frontier .story p{font:16px/1.55 Trail;margin:22px 0 14px;max-width:42ch}
+#start #frontier .quick{display:flex;flex-wrap:wrap;gap:7px}
+#start #frontier .quick a{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid #fff5;border-radius:25px;font:600 12px Trail;background:#ffffff08}
+#start #frontier .quick a:before{content:'✦';color:#ffc894}
+#start #frontier .quick a:hover{background:#ffffff25}
+#start #frontier .hero-controls{grid-row:2;grid-column:1/-1;position:relative!important;inset:auto!important;display:flex!important}
+#start #frontier .pager{position:static!important}
+#start #frontier .credit{left:auto;right:12%;bottom:6%;color:#e0d3bf}
+#start #frontier .agency-line{color:#e3d9c8}
+#start #frontier .story .actions{margin-top:22px}
+#start #booking-form,#start #rates,#start .season{scroll-margin-top:115px}
+@media(max-width:800px){
+#start.home #frontier{display:flex!important;flex-direction:column;align-items:stretch;gap:18px;padding:32px 6% 24px!important}
+#start.home #frontier .scenes{width:min(57vw,270px);margin:0 auto;flex:none}
+#start.home #frontier .scenes:after{inset:-8px}
+#start.home #frontier .stories{text-align:center;min-height:0}
+#start.home #frontier .story h2,#start.home #frontier .story h2.lead-title{font-size:clamp(53px,12vw,78px)!important}
+#start #frontier .story h2 br{display:none}
+#start #frontier .story h2 em:before{content:' '}
+#start.home #frontier .story p{margin:14px auto}
+#start.home #frontier .story .kicker{margin:0 auto 13px;font-size:10px}
+#start .story .kicker:before{display:none}
+#start #frontier .actions,#start #frontier .quick,#start #frontier .hero-controls{justify-content:center}
+#start #frontier .quick a{font-size:11px;padding:7px}
+#start #frontier .agency-line{margin:10px auto}
+#start #frontier .credit{top:24px;bottom:auto;right:4%;font-size:9px}
+#start header+main,#start .page-top+div{padding-top:42px}
+#start .float[data-label]:before{position:absolute;bottom:100%;right:8px}
+}
+@media(prefers-reduced-motion:reduce){#start.home #frontier .scenes:after{animation:none}}
