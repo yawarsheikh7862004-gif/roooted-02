@@ -1,0 +1,9 @@
+/* Rooted Journeys cinematic scroll: rotating section reveals, no repeated logo overlay. */
+.rj-cine-section{position:relative;transform-origin:50% 65%;transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform 1.2s cubic-bezier(.16,1,.3,1),filter 1.1s ease;backface-visibility:hidden}
+.rj-cine-ready .rj-cine-section:not(.rj-cine-visible){opacity:.3;transform:perspective(1300px) translate3d(calc(var(--rj-cine-side,1)*32px),70px,0) rotateY(calc(var(--rj-cine-side,1)*-9deg)) rotateX(7deg) scale(.91);filter:blur(5px)}
+.rj-cine-ready .rj-cine-section.rj-cine-visible{opacity:1;transform:perspective(1300px) translate3d(0,0,0) rotateY(0) rotateX(0) scale(1);filter:blur(0)}
+/* Protect interactive content and avoid sideways overflow during perspective effects. */
+html,body{overflow-x:clip}
+.rj-cine-section form,.rj-cine-section input,.rj-cine-section select,.rj-cine-section textarea,.rj-cine-section button{pointer-events:auto}
+@media(max-width:700px){.rj-cine-ready .rj-cine-section:not(.rj-cine-visible){opacity:.55;transform:perspective(900px) translate3d(0,35px,0) rotateX(5deg) scale(.96);filter:blur(2px)}}
+@media(prefers-reduced-motion:reduce){.rj-cine-section,.rj-cine-ready .rj-cine-section:not(.rj-cine-visible){opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}

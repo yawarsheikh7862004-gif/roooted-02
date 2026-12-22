@@ -1,0 +1,22 @@
+/* Visual-only polish: preserve pricing, forms, CTA actions and existing navigation. */
+.home #travel-guide{background:linear-gradient(145deg,#102b20 0%,#183d2d 65%,#102b20 100%)!important;color:#f5f0e6!important}
+.home #travel-guide .rj-editorial,.home #travel-guide .rj-editorial>p,.home #travel-guide .rj-tile,.home #travel-guide .rj-tile p,.home #travel-guide .rj-tile .cost-text{color:#f5f0e6!important}
+.home #travel-guide .rj-kicker{color:#e2c36b!important}
+.home #travel-guide h2,.home #travel-guide .rj-tile h3{color:#f6d993!important}
+.home #travel-guide .rj-tile{background:rgba(255,255,255,.055)!important;border:1px solid rgba(212,175,55,.26)!important;border-radius:18px!important;padding:clamp(18px,2.5vw,30px)!important;margin-bottom:15px!important;box-shadow:0 12px 28px rgba(0,0,0,.12)!important;transition:transform .3s ease,background .3s ease!important}
+.home #travel-guide .rj-tile:hover{transform:translateY(-4px);background:rgba(255,255,255,.09)!important}
+.home #travel-guide .rj-tile p,.home #travel-guide .rj-tile .cost-text{opacity:1!important;line-height:1.75!important}
+.home #travel-guide .rj-cta{color:#123524!important;background:#f0d48d!important;border-color:#f0d48d!important}
+/* Inner-page portrait: tall architectural arch instead of awkward circular crops. */
+.rj-inner .subhead .arch,.rj-inner .subhead .arch img,.rj-inner .subhead .arch .vista{border-radius:48% 48% 12px 12px!important}
+.rj-inner .subhead .arch{overflow:hidden!important;aspect-ratio:4/5!important;max-height:520px!important;min-height:0!important;background:#193b2b!important}
+.rj-inner .subhead .arch img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:center!important;display:block!important}
+@media(max-width:760px){
+ .home #travel-guide .rj-editorial{display:block!important;padding-inline:20px!important}
+ .home #travel-guide .rj-grid{display:block!important;margin-top:24px!important}
+ .home #travel-guide .rj-tile{display:block!important;padding:22px!important}
+ .home #travel-guide .rj-tile h3{font-size:clamp(24px,6vw,32px)!important;margin:8px 0!important}
+ .home #travel-guide .rj-tile p{font-size:16px!important;line-height:1.7!important}
+ .rj-inner .subhead .arch{width:min(100%,390px)!important;aspect-ratio:4/5!important;margin-inline:auto!important}
+}
+@media(prefers-reduced-motion:reduce){.home #travel-guide .rj-tile{transition:none!important}}
